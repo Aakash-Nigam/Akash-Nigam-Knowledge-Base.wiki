@@ -1,22 +1,4 @@
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![Virtual Reality](https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.42%20PM%20(1).jpeg)
 # Virtual Reality
 ## 1) What is VR (Virtual Reality)?
 * a. Virtual-Reality as "an artificial environment which is experienced
@@ -59,6 +41,7 @@ per second, screen refresh rate is the pace of the display to render
 images, and FOV is the extent to which the display can support eye
 and head movement.
 ## 3) Difference between VR and AR?
+![vr and ar](https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.45%20PM.jpeg)
 * a. Virtual reality and augmented reality accomplish two very different
 things in two very different ways, despite the similar designs of the
 devices themselves.
@@ -68,6 +51,9 @@ projecting information on top of what you're already seeing.
 with consumers, but show a lot of promise. They can completely change
 how we use computers in the future, but whether one or both will
 succeed is anyone's guess right now
+
+![diff of vr and ar](https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.42%20PM.jpeg)
+
 ## 4) How do I create Content for Virtual Reality?
 * a. We first need to understand the types of content that are played in
 Virtual Reality
@@ -76,9 +62,11 @@ Virtual Reality
 > 3. Live 3D rendered Model
 * b. Each of the above content types can be either Monoscopic or
 Stereoscopic in visual presentation.
+![monoscopic](https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.43%20PM.jpeg)
 * c. Stereoscopic content will give the perception of depth and which
 gives more immersion. Monoscopic content will be a flat
 image/video surrounding the user.
+![](https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.43%20PM%20(1).jpeg)
 * d. The content for VR is created either using camera and/or
 software.
 v. Camera (Monoscopic or Stereoscopic)
