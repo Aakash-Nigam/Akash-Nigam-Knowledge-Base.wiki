@@ -1,4 +1,4 @@
-![Virtual Reality](https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.42%20PM%20(1).jpeg)
+![Virtual Reality](https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.42%20PM%20(1).jpeg) 
 # Virtual Reality
 ## 1) What is VR (Virtual Reality)?
 * a. Virtual-Reality as "an artificial environment which is experienced
@@ -62,6 +62,9 @@ Virtual Reality
 > 3. Live 3D rendered Model
 * b. Each of the above content types can be either Monoscopic or
 Stereoscopic in visual presentation.
+
+***
+
 ![monoscopic](https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.43%20PM.jpeg)
 * c. Stereoscopic content will give the perception of depth and which
 gives more immersion. Monoscopic content will be a flat
@@ -69,49 +72,51 @@ image/video surrounding the user.
 ![](https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.43%20PM%20(1).jpeg)
 * d. The content for VR is created either using camera and/or
 software.
-v. Camera (Monoscopic or Stereoscopic)
-a. A normal phone camera :
-i. This makes us move our phone around clicking one
+* e. Camera (Monoscopic or Stereoscopic)
+1. A normal phone camera :
+* i. This makes us move our phone around clicking one
 picture each in different angles and then a
 software/app stitches all of them together.
-ii. It can give us a 360 image only and not video.
-iii. Example Google Cardboard camera app.
-b. A 360 camera or a Grid setup for multiple cameras will
+* ii. It can give us a 360 image only and not video.
+* iii. Example Google Cardboard camera app.
+2. A 360 camera or a Grid setup for multiple cameras will
 capture a 360 view
-i. This captures images from different sides/angles
+* i. This captures images from different sides/angles
 and gives one single image or video.
-ii. The output of these camera is an equirectangular
+* ii. The output of these camera is an equirectangular
 image or video
-vi. Software tools for Content creation
-a. 3D modeling software like 3DSMax, Maya, Blender, etc. are
+* vi. Software tools for Content creation
+* a. 3D modelling software like 3DSMax, Maya, Blender, etc. are
 used to create a 3D environment.
-vii. Once the 3d model of the environment is ready, export or render
+* vii. Once the 3d model of the environment is ready, export or render
 option is used to give final output of image or video.
-5) Which is the best platform for VR?
- Virtual reality is epic to the serious gamer. You can step inside the
+## 5) Which is the best platform for VR?
+* Virtual reality is epic to the serious gamer. You can step inside the
 game and often manipulate your surroundings. Placing a VR headset
 on is stepping into another world, and your game world will be as real
 as your non-game world.
- Choosing the best headset for you depends on several factors. In this
+* Choosing the best headset for you depends on several factors. In this
 review, we discuss which headsets are the most affordable, easiest
 to use, and perfect for your level of gaming. This is the reality of the
 virtual experience.
- Oculus Quest headset is the best platform for VR
- One of the biggest hurdles for virtual reality adoption is the ease of
+
+![oculus](https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.44%20PM.jpeg)
+* Oculus Quest headset is the best platform for VR
+* One of the biggest hurdles for virtual reality adoption is the ease of
 use. The Oculus Quest solves almost all of the problems that
 previously discouraged potential VR explorers. It doesn’t require any
 exterior sensors. It includes motion controllers, all the onboard 
 processing it needs, and a full six-degree freedom-of-movement.
 Best of all, there are no wires tethering you to a PC. And best
 experience to play with Oculus Quest headset
-6) SWOT Analysis
+## 6) SWOT Analysis
 Strengths Opportunities
 Easy And Intuitive interaction with VR
 System.
 New technologies.
 Easy and simple visualization of 3D
 Models and other data.
-Free VR engines and 3D modeling
+Free VR engines and 3D modelling
 Applications
 Creations and modifications of VR
 systems using student ideas.
@@ -130,17 +135,18 @@ interfaces.
 High Prices of latest 3D interfaces.
 Expensive repair of damaged
 hardware. 
-7) What Is Mixed reality?
-a. Mixed reality is augmented reality’s younger sibling. Where augmented reality
+## 7) What Is Mixed reality?
+* a. Mixed reality is augmented reality’s younger sibling. Where augmented reality
 is delivered through a handheld mobile device i.e. a smartphone or a tablet,
 mixed reality is delivered through head mounted see-through glasses.
-b. Mixed Reality is the merge of real and virtual worlds to produce new
+* b. Mixed Reality is the merge of real and virtual worlds to produce new
 environments and visualizations where physical and digital objects co-exist
 and interact in real time.
-c. For example – picture a surgeon having a digital overlay while performing an
+* c. For example – picture a surgeon having a digital overlay while performing an
 operation, providing detailed live information on the process and the current
 state of the patient like blood pressure and other vital insights.
-d. The term mixed reality was coined by Microsoft when they launched the
+* d. The term mixed reality was coined by Microsoft when they launched the
 Microsoft HoloLens in 2016. Apart from being head mounted mixed reality also
 stands out from augmented reality through a more advanced understanding of
 the physical space and ability to place holograms in that space.
+***
