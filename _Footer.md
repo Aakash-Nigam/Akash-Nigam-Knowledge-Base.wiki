@@ -69,6 +69,7 @@ Stereoscopic in visual presentation.
 * c. Stereoscopic content will give the perception of depth and which
 gives more immersion. Monoscopic content will be a flat
 image/video surrounding the user.
+
 ![](https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.43%20PM%20(1).jpeg)
 * d. The content for VR is created either using camera and/or
 software.
