@@ -4,7 +4,7 @@
 </p>
 
 ## 1) What is VR (Virtual Reality)?
-* a. Virtual-Reality as "an artificial environment which is experienced
+* **a. Virtual-Reality** as "an artificial environment which is experienced
 through sensory stimuli (as sights and sounds) provided by a computer
 and in which one's actions partially determine what happens in the
 environment."
