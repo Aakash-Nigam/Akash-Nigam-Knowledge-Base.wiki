@@ -1,5 +1,8 @@
-![Virtual Reality](https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.42%20PM%20(1).jpeg) 
 # Virtual Reality 
+<p align="center">
+  <img" src="https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.42%20PM%20(1).jpeg">
+</p>
+
 ## 1) What is VR (Virtual Reality)?
 * a. Virtual-Reality as "an artificial environment which is experienced
 through sensory stimuli (as sights and sounds) provided by a computer
@@ -41,7 +44,10 @@ per second, screen refresh rate is the pace of the display to render
 images, and FOV is the extent to which the display can support eye
 and head movement.
 ## 3) Difference between VR and AR?
-![vr and ar](https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.45%20PM.jpeg)
+ <p align="center">
+  <img" src="https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.45%20PM.jpeg">
+</p>
+
 * a. Virtual reality and augmented reality accomplish two very different
 things in two very different ways, despite the similar designs of the
 devices themselves.
@@ -52,7 +58,9 @@ with consumers, but show a lot of promise. They can completely change
 how we use computers in the future, but whether one or both will
 succeed is anyone's guess right now
 
-![diff of vr and ar](https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.42%20PM.jpeg)
+ <p align="center">
+  <img" src="https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.42%20PM.jpeg">
+</p>
 
 ## 4) How do I create Content for Virtual Reality?
 * a. We first need to understand the types of content that are played in
@@ -64,13 +72,18 @@ Virtual Reality
 Stereoscopic in visual presentation.
 
 ***
+ <p align="center">
+  <img" src="https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.43%20PM.jpeg">
+</p>
 
-![monoscopic](https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.43%20PM.jpeg)
 * c. Stereoscopic content will give the perception of depth and which
 gives more immersion. Monoscopic content will be a flat
 image/video surrounding the user.
 
-![](https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.43%20PM%20(1).jpeg)
+ <p align="center">
+  <img" src="https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.43%20PM%20(1).jpeg">
+</p>
+
 * d. The content for VR is created either using camera and/or
 software.
 * e. Camera (Monoscopic or Stereoscopic)
@@ -101,7 +114,10 @@ review, we discuss which headsets are the most affordable, easiest
 to use, and perfect for your level of gaming. This is the reality of the
 virtual experience.
 
-![oculus](https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.44%20PM.jpeg)
+ <p align="center">
+  <img" src="https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.44%20PM.jpeg">
+</p>
+
 * Oculus Quest headset is the best platform for VR
 * One of the biggest hurdles for virtual reality adoption is the ease of
 use. The Oculus Quest solves almost all of the problems that
