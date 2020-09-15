@@ -1,5 +1,5 @@
-<p align=”center”>
-  <img  src=”https://photos.google.com/share/AF1QipNnet-i2250eEQKCmEiImE01-uJCxdzMf-aZkU5mbZkSc47POx5QPjlaM_WXdarjA?key=emFvNWxBWjFoQXJybjNVUFlSUGc1ajBIdEJZaE5n”>
+<p align="center">
+  <img width="1500" height="150" src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/WhatsApp%20Image%202020-09-15%20at%2018.40.10.jpeg">
 </p>
 
 # Virtual Reality 
