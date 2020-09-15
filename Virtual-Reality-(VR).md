@@ -24,6 +24,9 @@ screens.
 * e. Virtual reality typically incorporates auditory and video feedback, but
 may also allow other types of sensory and force feedback through haptic
 technology.
+
+***
+
 ## 2) How Virtual Reality Works?
 * a. The primary subject of virtual reality is simulating the vision.
 * b. Every headset aims to perfect their approach to creating an
@@ -149,5 +152,7 @@ state of the patient like blood pressure and other vital insights.
 Microsoft HoloLens in 2016. Apart from being head mounted mixed reality also
 stands out from augmented reality through a more advanced understanding of
 the physical space and ability to place holograms in that space.
+<p align="center">
+  <img src="https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%2011.06.32%20PM.jpeg">
+</p>
 ***
-
