@@ -150,7 +150,6 @@ New technologies. | HMD needs to be connected to PC with cables. | Development o
 Easy and simple visualization of 3D Models and other data. | VR System Needs High Computational Powers. | Simplifications in the process of creation of new VR systems and devices. | Expensive repair of damaged hardware. 
 Free VR engines and 3D modelling Applications. |
 ------------------------------------------------------------------
-***
 
 ## 7) What Is Mixed reality?
 * a. Mixed reality is augmented reality’s younger sibling. Where augmented reality
