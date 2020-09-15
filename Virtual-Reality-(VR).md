@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="1080" height="150" src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/WhatsApp%20Image%202020-09-15%20at%2019.10.46.jpeg">
+  <img  src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/WhatsApp%20Image%202020-09-15%20at%2019.10.46.jpeg">
 </p>
 
 # Virtual Reality 
@@ -179,5 +179,5 @@ the physical space and ability to place holograms in that space.
 ***
 
 <p align="center">
-  <img width="1080" height="150" src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/WhatsApp%20Image%202020-09-15%20at%2019.56.49.jpeg">
+  <img  src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/WhatsApp%20Image%202020-09-15%20at%2020.01.36.jpeg">
 </p>
