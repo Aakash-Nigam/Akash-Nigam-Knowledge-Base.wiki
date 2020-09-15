@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="1500" height="150" src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/WhatsApp%20Image%202020-09-15%20at%2018.40.10.jpeg">
+  <img width="1080" height="150" src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/WhatsApp%20Image%202020-09-15%20at%2018.49.08.jpeg">
 </p>
 
 # Virtual Reality 
@@ -50,6 +50,8 @@ competent refresh rate and minimum 100-degree field of view (FOV)
 per second, screen refresh rate is the pace of the display to render 
 images, and FOV is the extent to which the display can support eye
 and head movement.
+***
+
 ## 3) Difference between VR and AR?
  <p align="center">
   <img" src="https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.45%20PM.jpeg">
@@ -68,6 +70,8 @@ succeed is anyone's guess right now
  <p align="center">
   <img" src="https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.42%20PM.jpeg">
 </p>
+
+***
 
 ## 4) How do I create Content for Virtual Reality?
 * a. We first need to understand the types of content that are played in
@@ -111,6 +115,9 @@ image or video
 used to create a 3D environment.
 * vii. Once the 3d model of the environment is ready, export or render
 option is used to give final output of image or video.
+
+***
+
 ## 5) Which is the best platform for VR?
 * Virtual reality is epic to the serious gamer. You can step inside the
 game and often manipulate your surroundings. Placing a VR headset
@@ -159,4 +166,5 @@ the physical space and ability to place holograms in that space.
 <p align="center">
   <img src="https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%2011.06.32%20PM.jpeg">
 </p>
+
 ***
