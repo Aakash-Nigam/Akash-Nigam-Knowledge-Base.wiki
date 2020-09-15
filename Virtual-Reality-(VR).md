@@ -1,6 +1,10 @@
+<p align=”center”>
+  <img  src=”https://photos.google.com/share/AF1QipNnet-i2250eEQKCmEiImE01-uJCxdzMf-aZkU5mbZkSc47POx5QPjlaM_WXdarjA?key=emFvNWxBWjFoQXJybjNVUFlSUGc1ajBIdEJZaE5n”>
+</p>
+
 # Virtual Reality 
 <p align="center">
-  <img" src="https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.42%20PM%20(1).jpeg">
+  <img src="https://github.com/Radheshyamvaishnav/Virtual-Reality/blob/master/WhatsApp%20Image%202020-09-14%20at%208.21.42%20PM%20(1).jpeg">
 </p>
 
 ## 1) What is VR (Virtual Reality)?
