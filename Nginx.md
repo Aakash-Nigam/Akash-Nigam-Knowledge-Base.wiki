@@ -9,8 +9,13 @@
 ***
 
 ## Index
-1. 
-2. 
+1. [What is web server?](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/wiki/Nginx#what-is-web-server)
+2. [Examples of web server?](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/wiki/Nginx#examples-of-web-server)
+3. [What is Nginx?](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/wiki/Nginx#what-is-nginx)
+4. [What is Nginx architecture?](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/wiki/Nginx#what-is-nginx-architecture)
+5. [Key features of Nginx?](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/wiki/Nginx#key-features-of-nginx)
+6. [File of Nginx](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/wiki/Nginx#file-of-nginx)
+7. [Installation of Nginx](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/wiki/Nginx#installation-of-nginx)
 
 ***
 
