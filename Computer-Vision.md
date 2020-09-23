@@ -1,11 +1,24 @@
+<img align="right" width="200" height="200" src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/curaksha%20img.jpeg">
+
 # **Computer Vision**
 
-Computer vision is a way in which the computer can understand the surrounding in better way using imagery that is image or video. 
-Computer vision (CV) or OpenCV which is a package used by computer to understanding the image or video. Etc
+
+**Computer vision is a way in which the computer can understand the surrounding in better way using imagery that is image or video. 
+Computer vision (CV) or OpenCV which is a package used by computer to understanding the image or video. Etc**
+
+<p align="center">
+  <img width="500" height="400" src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/cv.PNG">
+</p>
 
 ***
 
-**A story to learning some new concept between two friend's**
+# Index
+1. 
+2.
+
+***
+
+**A story to learn some new concept between two friend's**
 
 :sunglasses: : Hello !! :nerd_face: How are you?
 
@@ -32,7 +45,6 @@ and so on.
 
 ## What is Computer vision?
 
-
 ### Definition: 
 Computer vision is the process of using machines to understand and analyze imagery (both photos and videos).
 
@@ -56,3 +68,126 @@ Any other application that involves understanding pixels through software can sa
 ***
 
 ## How computer vision work’s?
+
+* In this field we have some assumes so create question and then we should go in the same way?
+* Ask a question that how any algorithm works or how human brain and eye take picture.
+* Same is computer vision starting from asking question 
+* Since we’re not decided on how the brain and eyes process images, it’s difficult to say how well the algorithms used in production approximate our own internal mental processes.
+* Machines interpret images very simply: as a series of pixels, each with their own set of color values. Consider the simplified image below, and how grayscale values are converted into a simple array of numbers:
+ 
+<p align="center">
+  <img src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/b%26w%20pixel.PNG">
+</p>
+
+
+* Assume for an image as a giant grid of different squares, or pixels (this image is a very simplified version of what looks like either Abraham Lincoln or a DE mentor).
+* Each pixel in an image can be represented by a number, usually from 0 – 255. The series of numbers on the right is what software sees when you input an image. For our image, there are 12 columns and 16 rows, which means there are 192 input values for this image.
+* Adding color’s make things more complicated. Computers usually read color’s as a series of 3 values [red, green, blue]/ (RGB) on that same 0 – 255 scale.
+* Know we have a worst case we have total 192 place from above eg: and every single space has three assumes for color which is 192*3=576 total 
+ 
+<p align="center">
+  <img src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/rbg%20pixel.PNG">
+</p>
+
+* Let’s see how color are selected, consider this tree:
+> * Each color value is stored in 8 bits.
+> * 8 bits * 3 colors per pixel=24 bits per pixel.
+> * A normal sized 1024*768 image *24 bits per pixel=almost 19M bits, or about 2.36 megabytes.
+* That’s a lot of memory to require for single image, and a lot of pixels for an algorithm to iterate over.
+* In this case the training a model comes in picture with meaningful accuracy: especially when you’re talking about Deep Learning **(what is deep learning?)** you’d usually need tens of thousands of images, and the more the merrier. Even if you were to use Transfer Learning **(what is a transfer learning?))** To use the insights of an already trained model, you’d still need a few thousand images to train yours on.
+* With the sheer amount of computing power and storage required just to train deep learning models for computer vision, it’s not hard to understand why advances in those two fields have driven Machine Learning forward to such a degree.
+
+***
+
+# How computer vision work in Business?
+
+**Computer vision is one of the areas in Machine Learning where core concepts are already being integrated into major products that we use every day.**
+Google is using maps to leverage their image data and identify street names, businesses, and office buildings and so on. 
+Facebook is using computer vision to identify people in photos, and do a number of things with that information. And also sales the information of the user.
+### Eg:
+  
+<p align="center">
+  <img src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/fb.PNG">
+</p>                
+
+Not only this companies but many other companies are using this technology for involving the company to next level. 
+**Eg.** Self-driving car, medical field, recognition, and so on. There are N number of application which are using computer vision for different purpose like Facebook 3d face creator and face recognition and many by Facebook. 
+
+Google is one of the big companies which are coming in the field of medical **Eg:** Google has been working with medical research teams to explore how deep learning can help medical workflows, and have made significant progress in terms of accuracy. To paraphrase from their research page:
+
+**“Collaborating closely with doctors and international healthcare systems, we developed a state-of-the-art computer vision system for reading retinal fundus images for diabetic retinopathy and determined our algorithm’s performance is on par with U.S. board-certified ophthalmologists. We’ve recently published some of our research in the Journal of the American Medical Association and summarized the highlights in a blog post.”**
+
+<p align="center">
+  <img src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/eye%20google.PNG">
+</p> 
+ 
+Snapchat filter and smart phone for facial recognition as well as in films and so on now a days computer vision is everywhere at every possible vision we can thing.
+
+***
+
+# One of the concept in this topic is **Computer vision and convolutional neural networks**
+
+***
+
+# Computer vision with algorithm
+
+Algorithmia makes it easy to deploy computer vision applications as scalable micro services. Our marketplace has a few algorithms to help get the job done:
+* **SalNet** automatically identifies the most important parts of an image
+* **Nudity Detection** detects nudity in pictures
+* **Emotion Recognition** parses emotions exhibited in images
+* **Deep Style** transfers next-level filters onto your image
+* **Face Recognition**.
+* **Image Memorability** judges how memorable an image is.
+
+A typical workflow for your product might involve passing images from a security camera into Emotion Recognition and raising a flag if any aggressive emotions are exhibited, or using Nudity Detection to block inappropriate profile pictures on your web application.
+
+***
+
+# Computer vision resources
+
+## Packages and frameworks
+
+### OpenCV – 
+**“OpenCV was designed for computational efficiency and with a strong focus on real-time applications. Adopted all around the world, OpenCV has more than 47 thousand people of user community and estimated number of downloads exceeding 14 million. Usage ranges from interactive art, to mines inspection, stitching maps on the web or through advanced robotics.”**
+
+### SimpleCV – 
+**“SimpleCV is an open source framework for building computer vision applications. With it, you get access to several high-powered computer vision libraries such as OpenCV – without having to first learn about bit depths, file formats, color spaces, buffer management, eigenvalues, or matrix versus bitmap storage.”**
+
+### Mahotas – 
+**“Mahotas is a computer vision and image processing library for Python. It includes many algorithms implemented in C++ for speed while operating in numpy arrays and with a very clean Python interface. Mahotas currently has over 100 functions for image processing and computer vision and it keeps growing.”**
+
+### Openface –
+**”OpenFace is a Python and Torch implementation of face recognition with deep neural networks and is based on the CVPR 2015 paper FaceNet: A Unified Embedding for Face Recognition and Clustering by Florian Schroff, Dmitry Kalenichenko, and James Philbin at Google. Torch allows the network to be executed on a CPU or with CUDA.”**
+
+### Ilastik –
+**“Ilastik is a simple, user-friendly tool for interactive image classification, segmentation and analysis. It is built as a modular software framework, which currently has workflows for automated (supervised) pixel- and object-level classification, automated and semi-automated object tracking, semi-automated segmentation and object counting without detection. Using it requires no experience in image processing.”**
+
+***
+
+# :nerd_face: this is good but what next?
+
+## Ok, good to know that you understand about computer vision know we are going to start project on the above topic.
+
+## :nerd_face: : What type of projects you are going to start?
+
+**Eg:**
+•	Face detection
+•	Face recognition
+•	Object detection 
+•	Character recognition 
+•	Etc
+
+Then by using this all we will create a big project.
+**Example:**
+ 
+My project
+
+Ok this look good but how to start in computer vision, which programming language to use, …………..
+
+Ok wait I can help u with provide some resousrce 
+
+***
+
+<p align="right">
+  <img width="300" height="100"src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/aakash%20nigam%20sign.jpeg">
+</p>                
