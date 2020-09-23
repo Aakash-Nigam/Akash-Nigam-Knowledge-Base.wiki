@@ -20,6 +20,7 @@ Computer vision (CV) or OpenCV which is a package used by computer to understand
 5. [Computer vision with algorithm](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/wiki/Computer-Vision#computer-vision-with-algorithm)
 6. [Computer vision resources](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/wiki/Computer-Vision#computer-vision-resources)
 7. [Project](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/wiki/Computer-Vision/_edit#project)
+8. [References](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/wiki/Computer-Vision/_edit#references)
 
 ***
 
@@ -48,7 +49,7 @@ and so on.
 
 :sunglasses: : Let's start. first...
 
-## What is Computer vision?
+# What is Computer vision?
 
 ### Definition: 
 Computer vision is the process of using machines to understand and analyze imagery (both photos and videos).
@@ -72,7 +73,7 @@ Any other application that involves understanding pixels through software can sa
 
 ***
 
-## How computer vision work’s?
+# How computer vision work’s?
 
 * In this field we have some assumes so create question and then we should go in the same way?
 * Ask a question that how any algorithm works or how human brain and eye take picture.
@@ -192,6 +193,17 @@ Then by using this all we will create a big project.
 :nerd_face: : Ok this look good but how to start in computer vision, which programming language to use, …………..
 
 :sunglasses: : Ok wait I can help u with provide some resource 
+
+***
+
+# References 
+
+1. OpenCV tutorial : https://docs.opencv.org/master/d9/df8/tutorial_root.html
+2. OpenCV index page : https://docs.opencv.org/master/index.html
+3. Modules : https://docs.opencv.org/master/modules.html
+4. Example using C++ : https://docs.opencv.org/master/examples.html
+5. OpenCV Java doc : https://docs.opencv.org/master/javadoc/index.html
+6. OpenCV Python tutorial : https://docs.opencv.org/master/d6/d00/tutorial_py_root.html
 
 ***
 
