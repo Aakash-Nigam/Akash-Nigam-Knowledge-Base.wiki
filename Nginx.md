@@ -2,18 +2,34 @@
 
 # Nginx
 
+<p align="center">
+  <img src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/Nginx/nginx.PNG">
+</p>                
+
+***
+
 ## Index
 1. 
 2. 
 
+***
+
 ## What is web server?
 
-
+<p align="center">
+  <img src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/Nginx/web%20server.PNG">
+</p> 
  
 **Web server are computer which deliver’s the requested web pages. Every web server has an IP address and a Domain name for identification.**
 
 **Example:**
+
+<p align="center">
+  <img width="800" height="300" src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/Nginx/web.PNG">
+</p> 
  
+***
+
 ## Examples of web server?
 
 1. XAMPP
@@ -22,6 +38,8 @@
 4. Microsoft IIS (is used in Microsoft studio eg: asp.net)
 5. NetBeans (?)
 6. Etc
+
+***
 
 ## What is Nginx?
 
@@ -33,15 +51,23 @@
 * Uses as non-threaded and event-driven architecture.
 * In short terms Nginx is a web server which reduce the loading time of web page and also work as proxy.
 
+***
+
 ## What is Nginx architecture?
 
 * It use Master slave architecture by supporting event-driven, asynchronous and non-blocking model.
 * This master slave is a simple for understanding and working with advanced level working.
+
+<p align="center">
+  <img width="900" height="600" src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/Nginx/master%20slave.PNG">
+</p> 
  
-1. Where master handle the worker for to assign different task / reading and processing control for multiple task.
+1. Where master handle the worker for assigning different task / reading and processing control for multiple task.
 2. What is cache loader and cache manager?
 
 It is used for storing the first time visited web page which helps to load the details again in faster way.
+
+***
 
 ## Key features of Nginx?
 
@@ -55,11 +81,15 @@ It is used for storing the first time visited web page which helps to load the d
 In Nginx we use configuration setting
 (The core setting of Nginx are mainly configured in the nginx.cof file. The configuration file is mainly structure into context (event, Http context))
 
-File of Nginx
+***
+
+## File of Nginx
 * work_processes (define the number of workers [cpu core=workers])
 * work_connections 
 * access_log and error_log (it store the error log and also which can help it for debugging)
 * gzip
+
+***
 
 ## Installation of Nginx
 
@@ -77,6 +107,8 @@ File of Nginx
 * sudo ufw allow ‘app list name’
 * sudo ufw status
 * sudo systemctl status nginx
+
+***
 
 ## Practical time
 
