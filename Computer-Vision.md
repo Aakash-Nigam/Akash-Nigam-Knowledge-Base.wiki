@@ -168,12 +168,13 @@ A typical workflow for your product might involve passing images from a security
 **“Ilastik is a simple, user-friendly tool for interactive image classification, segmentation and analysis. It is built as a modular software framework, which currently has workflows for automated (supervised) pixel- and object-level classification, automated and semi-automated object tracking, semi-automated segmentation and object counting without detection. Using it requires no experience in image processing.”**
 
 ***
+# Project
 
-# :nerd_face: this is good and i understand what u said but what next?
+:nerd_face: this is good and i understand what u said but what next?
 
-## :sunglasses: : Ok, good to know that you understand about computer vision know we are going to start project on the above topic.
+:sunglasses: : Ok, good to know that you understand about computer vision know we are going to start project on the above topic.
 
-## :nerd_face: : What type of projects you are going to start?
+:nerd_face: : What type of projects you are going to start?
 
 **Eg:**
 * Face detection
