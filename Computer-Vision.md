@@ -17,9 +17,9 @@ Computer vision (CV) or OpenCV which is a package used by computer to understand
 2. [How computer vision work’s?](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/wiki/Computer-Vision#how-computer-vision-works)
 3. [How computer vision work in Business?](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/wiki/Computer-Vision#how-computer-vision-work-in-business)
 4. [One of the concept in this topic is Computer vision and Convolutional neural networks](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/wiki/Computer-Vision#one-of-the-concept-in-this-topic-is-computer-vision-and-convolutional-neural-networks)
-5.[Computer vision with algorithm](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/wiki/Computer-Vision#computer-vision-with-algorithm)
-6.[Computer vision resources](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/wiki/Computer-Vision#computer-vision-resources)
-7.[Project](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/wiki/Computer-Vision#nerd_face--what-type-of-projects-you-are-going-to-start)
+5. [Computer vision with algorithm](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/wiki/Computer-Vision#computer-vision-with-algorithm)
+6. [Computer vision resources](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/wiki/Computer-Vision#computer-vision-resources)
+7. [Project](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/wiki/Computer-Vision#nerd_face--what-type-of-projects-you-are-going-to-start)
 
 ***
 
@@ -169,9 +169,9 @@ A typical workflow for your product might involve passing images from a security
 
 ***
 
-# :nerd_face: this is good but what next?
+# :nerd_face: this is good and i understand what u said but what next?
 
-## Ok, good to know that you understand about computer vision know we are going to start project on the above topic.
+## :sunglasses: : Ok, good to know that you understand about computer vision know we are going to start project on the above topic.
 
 ## :nerd_face: : What type of projects you are going to start?
 
