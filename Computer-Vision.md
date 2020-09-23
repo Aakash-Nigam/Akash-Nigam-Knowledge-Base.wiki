@@ -176,20 +176,21 @@ A typical workflow for your product might involve passing images from a security
 ## :nerd_face: : What type of projects you are going to start?
 
 **Eg:**
-•	Face detection
-•	Face recognition
-•	Object detection 
-•	Character recognition 
-•	Etc
+* Face detection
+* Face recognition
+* Object detection 
+* Character recognition 
+* Etc
 
 Then by using this all we will create a big project.
+
 **Example:**
  
-My project
+## [One Step to Disabled Person using OpenCV](https://github.com/Aakash-Nigam/OpenCV/tree/master/One%20Step%20to%20Disabled%20Person%20using%20OpenCV)
 
-Ok this look good but how to start in computer vision, which programming language to use, …………..
+:nerd_face: : Ok this look good but how to start in computer vision, which programming language to use, …………..
 
-Ok wait I can help u with provide some resousrce 
+:sunglasses: : Ok wait I can help u with provide some resource 
 
 ***
 
