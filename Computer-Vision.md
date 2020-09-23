@@ -13,7 +13,7 @@ Computer vision (CV) or OpenCV which is a package used by computer to understand
 ***
 
 # Index
-1. 
+1. [What is Computer Vision?](https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/wiki/Computer-Vision#what-is-computer-vision)
 2.
 
 ***
