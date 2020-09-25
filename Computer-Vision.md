@@ -139,26 +139,31 @@ Convolutional Neural Networks (CNNs or ConvNets) utilize the same major concepts
 
 The CNN uses three sorts of filters for feature extraction. For more detail and interactive diagrams, Ujjwal Karn’s walkthrough post on the topic is excellent.
 
-*Convolution*
+### *Convolution*
 
 During the convolution process (perhaps why it’s called a CNN) the input image pixels are modified by a filter. This is just a matrix (smaller than the original pixel matrix) that we multiply different pieces of the input image by. The output – often called a Feature Map – will usually be smaller than the original image, and theoretically be more informative.
 
-*ReLU*
+### *ReLU*
 
 This futuristic sounding acronym stands for Rectified Linear Unit, which is an easy function to introduce non-linearity into the feature map. All negative values are simply changed to zero, removing all black from the image. The formal function is y = max(0, x).
 
-*Pooling*
+### *Pooling*
 
 In pooling, the image is scanned over by a set width of pixels, and either the max, sum, or average of those pixels is taken as a representation of that portion of the image. This process further reduces the size of the feature map(s) by a factor of whatever size is pooled.
 
 All of these operations – Convolution, ReLu, and Pooling – are often applied twice in a row before concluding the process of feature extraction. The outputs of this whole process are then passed into a neural net for classification. The final architecture looks as follows:
 
-*If you’ve gotten lost in the details, not to worry. Just remember:*
+<p align="center">
+  <img src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/cnns.PNG">
+</p> 
+
+
+### *If you’ve gotten lost in the details, not to worry. Just remember:*
 
 Convolutional Neural Networks (CNNs) are a special type of Deep Learning that works really well on computer vision tasks
 A lot of preprocessing work is done on the input images to make them better optimized for the fully connecgted layers of the neural net
 
-*And that’s it!*
+### *And that’s it!*
 
 
 
