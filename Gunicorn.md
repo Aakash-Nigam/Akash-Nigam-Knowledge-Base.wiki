@@ -96,7 +96,7 @@ Django’s primary deployment platform is WSGI. WSGI stands for Web Server Gatew
 When you generate a new project using the start project command, Django creates a wsgi.py file inside your project directory. This file contains a WSGI application callable, which is an access point to your application. WSGI is used for both running your project with the Django development server, and deploying your application with the server of your choice in a production environment.
 
 <p align="center">
-  <img src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/Gunicorn/demo_file.PNG">
+  <img src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/Gunicorn/wsgi.PNG">
 </p>
 
 know we can test if Gunicorn is able to serve the project or not
