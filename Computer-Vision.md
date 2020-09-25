@@ -133,6 +133,35 @@ Snapchat filter and smart phone for facial recognition as well as in films and s
 
 # One of the concept in this topic is **Computer vision and convolutional neural networks**
 
+Much of the progress made in computer vision accuracy over the past few years is due in part to a special type of algorithm. Convolutional Neural Networks are a subset of Deep Learning with a few extra added operations, and they’ve been shown to achieve impressive accuracy on image-associated tasks.
+
+Convolutional Neural Networks (CNNs or ConvNets) utilize the same major concepts of Neural Networks, but add in some steps before the normal architecture. These steps are focused on feature extraction, or finding the best version possible of our input that will yield the greatest level of understanding for our model. Ideally, these features will be less redundant and more informative than the original input.
+
+The CNN uses three sorts of filters for feature extraction. For more detail and interactive diagrams, Ujjwal Karn’s walkthrough post on the topic is excellent.
+
+*Convolution*
+
+During the convolution process (perhaps why it’s called a CNN) the input image pixels are modified by a filter. This is just a matrix (smaller than the original pixel matrix) that we multiply different pieces of the input image by. The output – often called a Feature Map – will usually be smaller than the original image, and theoretically be more informative.
+
+*ReLU*
+
+This futuristic sounding acronym stands for Rectified Linear Unit, which is an easy function to introduce non-linearity into the feature map. All negative values are simply changed to zero, removing all black from the image. The formal function is y = max(0, x).
+
+*Pooling*
+
+In pooling, the image is scanned over by a set width of pixels, and either the max, sum, or average of those pixels is taken as a representation of that portion of the image. This process further reduces the size of the feature map(s) by a factor of whatever size is pooled.
+
+All of these operations – Convolution, ReLu, and Pooling – are often applied twice in a row before concluding the process of feature extraction. The outputs of this whole process are then passed into a neural net for classification. The final architecture looks as follows:
+
+*If you’ve gotten lost in the details, not to worry. Just remember:*
+
+Convolutional Neural Networks (CNNs) are a special type of Deep Learning that works really well on computer vision tasks
+A lot of preprocessing work is done on the input images to make them better optimized for the fully connecgted layers of the neural net
+
+*And that’s it!*
+
+
+
 ***
 
 # Computer vision with algorithm
@@ -146,6 +175,8 @@ Algorithmia makes it easy to deploy computer vision applications as scalable mic
 * **Image Memorability** judges how memorable an image is.
 
 A typical workflow for your product might involve passing images from a security camera into Emotion Recognition and raising a flag if any aggressive emotions are exhibited, or using Nudity Detection to block inappropriate profile pictures on your web application.
+
+https://algorithmia.com/blog/advanced-image-manipulation-and-data-extraction
 
 ***
 
