@@ -1,6 +1,4 @@
-<p align="center">
-  <img  src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/WhatsApp%20Image%202020-09-15%20at%2019.10.46.jpeg">
-</p>
+
 
 # Virtual Reality 
 <p align="center">
