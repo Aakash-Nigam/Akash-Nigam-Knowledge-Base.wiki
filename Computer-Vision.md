@@ -1,4 +1,4 @@
-<img align="right" width="200" height="200" src="https://github.com/Aakash-Nigam/Akash-Nigam-Knowledge-Base/blob/master/curaksha%20img.jpeg">
+
 
 # **Computer Vision**
 
